@@ -18,3 +18,12 @@ desktop.ini
 # Python tooling
 __pycache__/
 *.pyc
+
+# Node / Bun / Vite / Workbench
+node_modules/
+build/
+dist/
+coverage/
+.env*
+!.env.example
+.aistudio/
