@@ -18,7 +18,7 @@ This adapter is the Google AI Studio entry point. It embeds the ordinary L1 Harn
 
 1. **L1 — already embedded:** use the Identity, Router, execution contract, full module index, failure policy, task-card URLs and pipeline URLs in the embedded Harness.
 2. **L2 — select by intent:** fetch one matching task card when the task is a portrait, cinematic duo, concept poster or fast variant. For other tasks, skip L2 if no card fits.
-3. **Pipeline — select by target:** for model-specific image prompting, fetch the matching pipeline pack: `nai5`, `anima`, `moss` or `moss-tags`. MOSS Caption/Layout uses `moss`; verified Tags use `moss-tags`.
+3. **Pipeline — select by target:** for model-specific image prompting, fetch the matching pipeline pack: `nai5`, `anima`, `moss` or `moss-tags`. MOSS Caption/Layout uses `moss`; verified Tags use `moss-tags`. For MOSS fashion/key-visual/otaku-aesthetic tasks on web Gemini / AI Studio, fetch `moss` + the matching L2 card together, and include `bundle/references/moss-image-renderer/references/otaku-aesthetic-playbook.md` when vivid rendering anchors are needed.
 4. **L3 — only when needed:** fetch the selected module contract and the specific reference files required for complex, novel, uncertain or failed tasks. Use the module index's exact URL. Technical tasks route to their corresponding module; `planned` modules are placeholders, not implemented capabilities.
 5. **Version check:** compare each fetched file's Harness version with this adapter's version. If a file is from a different version, retry using the same commit-pinned path when available. If consistency cannot be established, disclose that limitation and apply the existing failure policy.
 

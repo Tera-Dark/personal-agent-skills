@@ -12,6 +12,11 @@
 | 平面图形 | `editorial poster design`, `strong shape hierarchy`, `deliberate negative space` | 标题安全区、视觉动线、图形重量 |
 | 手绘低饱和 | `soft painted shadows`, `restrained highlights`, `limited warm grey palette` | 光源、皮肤、衣服与背景统一调色 |
 | 极简设计 | `quiet negative space`, `simple silhouette` | 避免为填空添加道具与装饰 |
+| 女画师清透约稿 | `delicate colored linework`, `airy cel-shading`, `translucent backlit hair strands`, `soft color bleeding` | 人物五官、发丝透光、领口首饰局部高密与纸面呼吸留白 |
+| 二游高完成度立绘 | `high-craft anime game key visual`, `sweeping silhouette motion`, `distinct fabric and metal specular sheen` | 宏观大轮廓、四层服装结构、体积阴影与材质反光对比 |
+| 日系亚萌 / 亚文化 | `glossy expressive anime eyes`, `oversized slouchy cuffs`, `playful asymmetric styling`, `dark structural trim` | 眼瞳玻璃通透感、大袖口/短裙/袜饰萌点剪裁、成组撞色 |
+| 阴阳师和风妖异 | `opulent Heian eastern fantasy`, `sweeping layered furisode`, `mineral pigment palette`, `warm lantern glow vs cool moonlight` | 宽大振袖/狩衣大轮廓、矿彩朱金墨白、式神符纸水影与光色对抗 |
+| 美学光影摄影 | `poetic film-still ambience`, `gentle foreground framing`, `warm sunlight or dusk neon spill`, `shallow depth of field` | 真实观看机位、前景虚化遮挡、光线在皮肤与发缘的真实渗透 |
 
 ## 优先执行“媒介分区”，不是加更多词
 

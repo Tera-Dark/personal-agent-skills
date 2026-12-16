@@ -454,7 +454,11 @@ async function startServer() {
         pathsToLoad.map(async (item) => {
           try {
             const text = await fetchRawGitHubText(repo, sha, item.path);
-            const charLimit = item.label.startsWith('Module (') ? 3500 : 5500;
+            const charLimit = item.label.startsWith('Pipeline (')
+              ? 28000
+              : item.label.startsWith('Module (')
+                ? 14000
+                : 14000;
             return { label: item.label, text: text.slice(0, charLimit), ok: true };
           } catch {
             return { label: item.label, text: '', ok: false };
@@ -499,8 +503,8 @@ Base: ...
 Character 1: ...
 Character 2: ...
 4. Anima 规则：输出单块 Tag + 自然语言混合提示词，不要混入 NAI5 分角色语法。
-5. MOSS 规则：moss 输出流畅具体的单段英文视觉 Caption；moss-tags 输出干净逗号分隔标签。严禁出现 NAI5 的 Base / Character 1 分隔符。
-6. 高频审美禁区：严禁无因果钟表、链条、蝴蝶、玫瑰花瓣、漂浮粒子、塑料皮肤，以及 35mm、cinematic lighting 等空泛标签；改用具体物理光源、构图比例、材质结构、微表情和动作关系。
+5. MOSS 规则：moss 输出流畅且有画感的单段英文视觉 Caption（在无外部画师串时，显式锚定二次元线条/笔触或美学摄影质感、活人眼神火花、发衣反重力流动韵律与通透光色空气，严禁写成干瘪冷淡的裁缝/博物馆说明书）；moss-tags 输出干净逗号分隔标签。严禁出现 NAI5 的 Base / Character 1 分隔符。
+6. 高频审美禁区：严禁无因果钟表、链条、蝴蝶、玫瑰花瓣、漂浮粒子、塑料皮肤，以及 35mm、cinematic lighting 等空泛标签；改用具体物理/绘画光源、构图比例、二次元服设剪裁结构、微表情和动作关系。匹配用户高频审美域（女画师约稿 / 二游立绘 / 日系亚萌亚文化 / 阴阳师东方妖异 / 美学摄影）。
 7. 提取出提示词中值得用 Danbooru Tag Gate 核验的关键英文候选标签（最多 8 个），分别标注 group（characters / series / general）。`;
 
       const systemInstruction = `你是 Tera-Dark 专属的 Personal Agent Skills 多域提示词专辑编译引擎。

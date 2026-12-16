@@ -41,7 +41,7 @@ metadata:
 
 用户明确说 MOSS-Image / MOSS 生图 / MOSS Caption / MOSS Tags / MOSS Layout 时选 `moss-image-renderer`，不走 Generic Adapter，不把 NAI5/Anima 的权重/多人格式套进去。
 
-- **Caption（默认）**：Visual Prompt Core → `pipeline_packs.moss`；自然语言不强制读取 Danbooru 索引。
+- **Caption（默认）**：Visual Prompt Core → `pipeline_packs.moss`；自然语言不强制读取 Danbooru 索引。面对女画师约稿、二游立绘、日系亚萌亚文化、阴阳师东方妖异、美学摄影请求时，配合相应 L2 卡及按需参考（`unified-otaku-aesthetic-atlas.md`、`otaku-garment-lexicon.md`、`otaku-aesthetic-playbook.md`），用具有画感与光色呼吸的英文 Caption 补偿缺失外部画师串的问题。
 - **Tags / canonical identity**：Visual Prompt Core → `pipeline_packs.moss-tags`，调用 Danbooru Gate 验证 exact/alias；已验证拼写不代表模型已学会。
 - **Layout**：用 `moss` pack 编译官方 `abs_centralized` / `yxyx` 的 JSON；xyxy 草稿需 `scripts/moss_layout.py` 或官方工具转换。
 - 纯靠风格词时不带任何画师串；Base/SFT 共享规范但具体风格效果待实际测试。模型选择不改变 Artist Eye 和 Blueprint。

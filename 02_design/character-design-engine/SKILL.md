@@ -93,13 +93,15 @@ A character blueprint is READY when identity and locked facts, relevant silhouet
 ## 自检
 
 - [ ] 身份、服饰和用户锁定条件是否保留？未证实的细节是否避免冒充事实？
-- [ ] 角色轮廓、材质与色彩是否符合本次题材和用户偏好？
-- [ ] 可选装饰、叙事或异常点是否确实有用？不需要时不添加。
+- 角色轮廓、材质与色彩是否符合本次题材和用户偏好？
+- [ ] 二次元/宅向服设时，是否结合 `references/otaku-garment-lexicon.md` 做出体量反差、呼吸感剪裁与反重力流动，避免三次元通勤死板感？
 - [ ] 画面构图是否交给 illustration-direction，未额外发明模型语法？
 
 ## References
 
 - `references/oc-design-system.md` — 六层结构、五种轮廓策略、姿势-镜头对应、展示方式、复杂度控制、反平庸检查、开放式请求默认行为
 - `references/garment-lexicon.md` — 穿搭原型、四层叠穿、不对称手法、材质碰撞矩阵、领/袖/腰/裙词汇（英文短语可直接进 prompt）
+- `references/otaku-garment-lexicon.md` — 二次元宅向服设词库：女画师约稿轻高定、二游礼装、日系亚萌/亚文化、阴阳师和风妖异、美学摄影轻时装与萌点剪裁法则
+- `references/commercial-game-fashion-calibration-2026-10.md` — 二游商业高定、妩媚擦边边界、新中式旗袍联动与防重复模板校准
 - `references/maximalist-oc-design-grammar.md` — 极繁精美人设专用设计语法：宏观轮廓、服装多层、统一母题、非对称重量、材质碰撞、多尺度细节与 pose activation
 - `references/maximalist-atelier-plate-grammar.md` — 极繁艺术展示板语法：大型低对比支撑形、单一构图轴、图形骨架、局部完成、留白、母题变形与艺术版式

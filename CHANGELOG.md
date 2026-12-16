@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.1.0] — 2026-12-16 · MOSS unified otaku aesthetic & web-Gemini vitality upgrade
+
+- Add `00_core/aesthetic-director-core/references/unified-otaku-aesthetic-atlas.md` integrating the owner's five preferred aesthetic domains (female-oriented commission illustration, commercial anime-game key visuals, Japanese subculture/moe, Onmyoji-style eastern fantasy, and poetic aesthetic photography) with positive vitality drivers (living gaze spark, anime shape flow, translucent air & color chemistry, macro silhouette with breathing negative space).
+- Add `02_design/character-design-engine/references/otaku-garment-lexicon.md` covering anime/otaku tailoring skeletons, big-vs-delicate proportion contrast, framed breathing skin, and anti-gravity drapery phrases for MOSS natural language and tag compilation.
+- Upgrade `03_prompt/moss-image-renderer` (`SKILL.md`, `references/style-control.md`, `references/examples.md`, and new `references/otaku-aesthetic-playbook.md`) to compensate for the lack of NAI5's fixed external artist stack by embedding medium, brushwork/linework, light chemistry, and anti-police-report prose rules directly in `bundle/pipelines/moss.md` (marked `[Candidate] / IMAGE-PENDING`).
+- Upgrade L1 (`taste-core.md`, `router-quickstart.md`) and L2 task cards (`portrait.md`, `concept-poster.md`, `cinematic-duo.md`) plus `kernel/adapters/aistudio.md` so web Gemini sessions pull unified otaku aesthetics cleanly within the 5500-token L1 budget.
+- Fix `server.ts` hard slice truncation (`5500` chars was cutting off `moss-image-renderer` inside `bundle/pipelines/moss.md`) and expand `src/lib/routerEngine.ts` domain/aesthetic routing.
+
 ## [7.0.0] — 2026-10-30 · Composition-first taste handoff
 
 - Explicitly requested aesthetics load their actual module and relevant reference even on the lightweight path; selected visible composition choices survive prompt compilation.

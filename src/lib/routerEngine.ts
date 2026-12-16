@@ -102,11 +102,11 @@ export function analyzePromptIntent(
 
   // 4. Aesthetic Overlay Detection
   const aestheticModules: string[] = [];
-  if (/小画师|蒸蒸|zheng|米画师|女性向|作者感|活人感|高定肖像/.test(lower)) {
+  if (/小画师|蒸蒸|zheng|米画师|女性向|作者感|活人感|高定肖像|女画师|约稿/.test(lower)) {
     aestheticModules.push('small-artist-brain');
     reasons.push('挂载 small-artist-brain 审美决策覆盖层');
   }
-  if (/电影感|日系电影|抓拍|纪实|生活流|观察机位|镜头|雨夜|街头|cinematic/.test(lower)) {
+  if (/电影感|日系电影|抓拍|纪实|生活流|观察机位|镜头|雨夜|街头|cinematic|美学摄影|光影摄影/.test(lower)) {
     aestheticModules.push('japanese-cinematic-composition');
     reasons.push('挂载 japanese-cinematic-composition 机位与决定性瞬间模块');
   }
@@ -114,9 +114,14 @@ export function analyzePromptIntent(
     aestheticModules.push('editorial-layout-design');
     reasons.push('挂载 editorial-layout-design 图文平面构成模块');
   }
-  if (/人设|服设|服装|高定|立绘|oc|character\s*sheet|极繁/.test(lower)) {
+  if (/人设|服设|服装|高定|立绘|oc|character\s*sheet|极繁|二游|亚萌|亚文化|地雷|水手|阴阳师|和风|妖异|振袖|狩衣/.test(lower)) {
     aestheticModules.push('character-design-engine');
-    reasons.push('挂载 character-design-engine 轮廓与服装工程模块');
+    reasons.push('挂载 character-design-engine 轮廓与宅向服装工程模块');
+  }
+  if (/插画|立绘|阴阳师|妖异|亚萌|亚文化|二游|氛围|审美|灵性/.test(lower)) {
+    aestheticModules.push('aesthetic-director-core');
+    aestheticModules.push('illustration-direction');
+    reasons.push('挂载 aesthetic-director-core 与 illustration-direction 统合宅向审美与画面命题');
   }
 
   if (reasons.length === 0) {
