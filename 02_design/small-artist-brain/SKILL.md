@@ -39,6 +39,13 @@ metadata:
 
 用户对明日方舟铃兰「春日繁花枝、粉乳白淡金、自然坐姿、轻风发丝与尾巴、安静温和」方向表示「表现感觉很不错」；这支持**角色气质与花枝/环境共同组织构图**，但并不授权通用模式每张图加樱花、飞纸或星屑。属于文字正评，非可确认的固定 seed NAI5 成图验证。证据索引：`00_core/personal-identity-profile/references/session-feedback-2026-10-14-15.md`。
 
+## 小红书女性向 OC 高定服设与轻手绘立绘专项（2026-12 归属锁定）
+
+专门面向**小红书 / 米画师女性向 OC 高定服设、极繁约稿插画与轻手绘淡彩服设立绘**的审美需求（**不适用于日常穿搭、生活流随拍或纪实电影分镜**），统一归属本模块，按需读取 `references/xiaohongshu-oc-couture-grammar.md`：
+
+- 优先**轻盈柔美的高定织物（真丝/透纱/蕾丝/珍珠）**或**轻手绘淡彩纸感（灰褐细线稿 + 水彩薄涂 + 上重中蓬/裸腿留白/大白靴廓形）**，让复古日常小物、植物与服装大廓形形成统一闭环，保持冷调通透和谐。
+- 严格避开实图已否决的中二硬核皮带铁笼、尖刺铁冠、荧光青焰、粗黑漫线、深蹲透视及普通影棚蓝白蓬蓬裙站桩。
+
 ## 不可妥协的审美判断
 
 **跨模块电影感审美校准（2026-10-14）**：用户新增 12 格电影插画参考，反对“漂亮背景+模板化角色摆拍”。本模块只强化不同步微表情、活人行为、独立的角色反应、图形色块、受控失边与不均匀密度；**镜头、时间相位、观察者位置仍归 `illustration-direction`**。按需参照其唯一来源 `02_design/illustration-direction/references/cinematic-12-frame-study-2026-10-14.md`，不要在本模块复制出一套平行相机规则。
@@ -126,6 +133,7 @@ handoff_notes: "传给 Illustration/Character owner 的决定，renderer 不可�
 ## References
 
 - `references/composition-quick-card.md` — 日常网页创作用的精简构图卡；明确要求完整研究或卡片不足时再读下面的完整资料。
+- `references/xiaohongshu-oc-couture-grammar.md` — **小红书女性向 OC 高定服设与轻手绘淡彩立绘专项**（仅限女性向 OC 约稿/服设，不用于日常设计；含极繁高定/淡彩立绘双分支与实图否决红线）。
 - `references/zheng-transferable-grammar.md` — 16 作品抽象出的构图、配色、活人表情、疏密与提示词转译规则。
 - `references/zheng-16-work-study.md` — 16 张可见作品的逐张观察，含证据编号、差异和边界。
 - `references/premium-illustration-12-work-study-2026-10.md` — 新批次 12 图观察与跨题材增量：长图节奏、编辑版式、真实承重、主动失边、完成度选择。

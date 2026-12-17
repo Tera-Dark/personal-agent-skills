@@ -1,5 +1,11 @@
 # Changelog
 
+## [7.2.1] — 2026-12-17 · Scope Xiaohongshu female-oriented OC couture to small-artist-brain
+
+- Add `02_design/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md` and link it in `02_design/small-artist-brain/SKILL.md` and `references/composition-quick-card.md`, strictly scoping Xiaohongshu/Miyoushe-style female-oriented OC maximalist couture & hand-drawn watercolor design plates under `small-artist-brain` (explicitly excluded from everyday design, candid daily, or realistic cinema modes).
+- Record user image-feedback guardrails (rejecting leather harness cages, metal spikes, neon cyan flames, thick black outlines, squat poses, generic studio catalog standing, and uncoordinated prop/color collages) while capturing the two preferred branches: gossamer maximalist couture and hand-drawn watercolor OC plates with cohesive prop-botanical-silhouette loops.
+- Log scoped evidence `FB-20261217-01` and `FB-20261217-02` in `00_core/personal-identity-profile/references/feedback-ledger.md` and add regression checks in `tests/test_moss_otaku_aesthetic_upgrade.py`.
+
 ## [7.2.0] — 2026-12-17 · Graphic narrative gate, anatomy safety & style-soul extraction
 
 - Add **Graphic Narrative & Negative-Space Gate** (default ≥30%–40% clean breathing negative space, explicit positive/negative polarity before detail, core psychological shape contrast, and ban on unrequested background clutter such as temples, ponds, light beams, or confetti trails) across `unified-otaku-aesthetic-atlas.md`, `aesthetic-director-core/SKILL.md`, `illustration-direction/SKILL.md`, and `moss-image-renderer/SKILL.md`.

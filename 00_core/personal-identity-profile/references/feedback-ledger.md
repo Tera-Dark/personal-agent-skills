@@ -6,6 +6,8 @@
 
 | ID / 日期 | 作用域 · 维度 | 来源与信号 | 解读与下一轮可操作约束 | 状态 / 归属 |
 | --- | --- | --- | --- | --- |
+| FB-20261217-01 · 12-17 | module:small-artist-brain · scope/oc-couture | USER-EXPLICIT-POLICY：「目前不断优化的都归属于小画师脑，专门给小红书女性设计 OC 服设插画，不是日常设计类的」 | 小红书女性向 OC 高定服设与轻手绘设计立绘审美严格归属 `small-artist-brain`（`xiaohongshu-oc-couture-grammar.md`），不污染日常/电影分支 | confirmed → small-artist-brain / xiaohongshu-oc-couture-grammar.md |
+| FB-20261217-02 · 12-17 | module:small-artist-brain · oc-fashion/rendering | USER-IMAGE-REPORT：5分否决皮带铁笼/荧光青焰/粗黑线/深蹲，6–7分否决影棚蓝白蓬蓬裙与元素拼贴不和谐；认可牵牛花+复古电话轻手绘淡彩例图 | OC 服设优先轻盈织物与冷调通透 3 色+≤3% 嫩绿点缀，或轻手绘灰褐细线薄涂（短斗篷/蓬腰胯/细腿/大白靴 + 道具植物廓形闭环），禁用中二皮带铁笼与蹲姿 | confirmed → small-artist-brain / xiaohongshu-oc-couture-grammar.md |
 | FB-20261015-01 · 10-15 | global · generation/output | USER-EXPLICIT-POLICY：「输出提示词给我就行，不要生成图片，以后都是这样」 | 只交 prompt 文字，不因「设计插画」擅自调用生图；实际要求生图才生成 | promoted → taste-core / kernel |
 | FB-20261015-02 · 10-15 | model:NAI5 · output | USER-EXPLICIT-POLICY：「不用带画师串和质量词，我已固定」 | 普通 NAI5 内容版**默认不加 artist / quality / year / Negative**；用户专门要串才输出；英文 Tags + 简短 NL + 可复制单框 | promoted → taste-core / nai5-renderer |
 | FB-20261015-03 · 10-15 | mode:cinematic · camera/narrative | TEXT-REJECTED + TEXT-APPROVED：「很丑很难看」「尽量内容少而明确」「俩分镜，都人物面部特写，情绪渲染很饱满」 | 双格剧情情绪稿用两张同场面部反应的**信息增量**而非堆环境；仅在用户指定双格时启用 | confirmed → illustration-direction / session study |

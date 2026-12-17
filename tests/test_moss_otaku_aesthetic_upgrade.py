@@ -82,6 +82,25 @@ class MossOtakuAestheticUpgradeTests(unittest.TestCase):
             self.assertIn("去主体留灵魂 · 进阶 6 维", doc)
             self.assertIn("正负形与色块极性", doc)
 
+    def test_v721_xiaohongshu_oc_scoped_to_small_artist_brain(self):
+        small_skill = (ROOT / "02_design/small-artist-brain/SKILL.md").read_text(encoding="utf-8")
+        ref_rel = "references/xiaohongshu-oc-couture-grammar.md"
+        self.assertIn(f"`{ref_rel}`", small_skill)
+        ref_path = ROOT / "02_design/small-artist-brain" / ref_rel
+        bundled_path = ROOT / "bundle/references/small-artist-brain" / ref_rel
+        self.assertTrue(ref_path.is_file(), ref_path)
+        self.assertTrue(bundled_path.is_file(), bundled_path)
+
+        content = ref_path.read_text(encoding="utf-8")
+        for token in ("不适用于", "极繁高定约稿插画", "轻手绘淡彩服设立绘", "皮带铁笼", "IMAGE-PENDING"):
+            self.assertIn(token, content)
+
+        ledger = (ROOT / "00_core/personal-identity-profile/references/feedback-ledger.md").read_text(
+            encoding="utf-8"
+        )
+        for fid in ("FB-20261217-01", "FB-20261217-02"):
+            self.assertIn(fid, ledger)
+
 
 if __name__ == "__main__":
     unittest.main()

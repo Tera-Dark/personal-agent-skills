@@ -1,6 +1,6 @@
 {
   "name": "personal-agent-skills",
-  "version": "7.2.0",
+  "version": "7.2.1",
   "repo": "Tera-Dark/personal-agent-skills",
   "branch": "main",
   "raw_base": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/",
@@ -8,9 +8,9 @@
   "harness_full_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/HARNESS-FULL.md",
   "aistudio_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/AISTUDIO.md",
   "aistudio_tokens": 6404,
-  "handshake": "Harness v7.2.0 loaded · 21 modules · 说需求，或发参考图。",
+  "handshake": "Harness v7.2.1 loaded · 21 modules · 说需求，或发参考图。",
   "core_tokens": 5313,
-  "full_tokens": 260657,
+  "full_tokens": 262921,
   "pipeline": {
     "aesthetic_gate": "aesthetic-director-core",
     "blueprint_gate": {
@@ -245,7 +245,7 @@
           "path": "references/feedback-ledger.md",
           "bundle_path": "bundle/references/personal-identity-profile/references/feedback-ledger.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/personal-identity-profile/references/feedback-ledger.md",
-          "tokens": 1888
+          "tokens": 2188
         },
         {
           "path": "references/identity-quickstart.md",
@@ -256,7 +256,7 @@
       ],
       "tokens_skill": 709,
       "tokens_bundle": 1548,
-      "tokens_full_bundle": 33049
+      "tokens_full_bundle": 33349
     },
     {
       "name": "aesthetic-director-core",
@@ -757,6 +757,7 @@
         "references/zheng-transferable-grammar.md",
         "references/premium-illustration-12-work-study-2026-10.md",
         "references/style-tests.md",
+        "references/xiaohongshu-oc-couture-grammar.md",
         "references/composition-quick-card.md"
       ],
       "reference_files": [
@@ -785,15 +786,21 @@
           "tokens": 2549
         },
         {
+          "path": "references/xiaohongshu-oc-couture-grammar.md",
+          "bundle_path": "bundle/references/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md",
+          "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md",
+          "tokens": 1516
+        },
+        {
           "path": "references/composition-quick-card.md",
           "bundle_path": "bundle/references/small-artist-brain/references/composition-quick-card.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/small-artist-brain/references/composition-quick-card.md",
-          "tokens": 678
+          "tokens": 764
         }
       ],
-      "tokens_skill": 3945,
-      "tokens_bundle": 4480,
-      "tokens_full_bundle": 19557
+      "tokens_skill": 4286,
+      "tokens_bundle": 4875,
+      "tokens_full_bundle": 21519
     },
     {
       "name": "anima-renderer",
