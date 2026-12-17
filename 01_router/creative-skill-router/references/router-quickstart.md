@@ -4,6 +4,8 @@ Determine task, target, locks and output mode. Load a suitable L2 card; use L3 f
 
 **Software UI/UX** → on-demand `chatgpt-inspired-ui`, NOT illustration/Prompt renderer. Preserve existing features, verify mobile/desktop.
 
+**Essence Divergence** ("本质发散 / 追本溯源 / 发散设计") → on-demand `essence-divergence-brain`: 4-axis exclusion → elevate to pure sensation essence → strip original shell → recombine brand-new scenes/garments/framing, then route through Aesthetic/Blueprint Gates (plus `small-artist-brain` 5-gate check for female OC).
+
 Default target: last explicitly requested NAI5, Anima or MOSS-Image. MOSS Caption/Layout uses moss pack without mandatory tag lookup; MOSS Tags or canonical identity uses moss-tags with Danbooru Gate. For prompt compilation use visual-prompt-core → optional danbooru-tag-gate for hard tags → target renderer; model syntax does NOT belong to Router. NAI5 Base + per-character fields for multiple people; MOSS uses one Caption, comma Tags or yxyx/abs_centralized JSON Layout; no NAI5 character separators. Single image prompts in one copyable block. User asks to evaluate images → evaluation-loop; reference analysis → image-reverse-analysis; technical tasks route to corresponding modules, but planned technical cards are not implementations.
 
 Current constraints and original outfit take precedence. When critical target data is missing, ask one question or fail closed.

@@ -1,5 +1,17 @@
 # Changelog
 
+## [7.5.0] — 2026-12-17 · Essence Divergence Brain (Two-step root-tracing creative divergence skill)
+
+- Add standalone `02_design/essence-divergence-brain` (`SKILL.md`, `references/invisible-imitation-methodology.md`, `references/oc-and-illustration-transfer.md`): formalizes the two-step root-tracing divergence workflow (**01 Deconstruct via 4-Axis Exclusion Test** across Color/Styling/Location/Pose + **Elevate Form → Pure Sensation Essence** → **02 Strip Original Shell & Recombine** across brand-new scenes, carriers/garments, and framing in a 4-tier escalation ladder), plus safe transfer rules into anime OC/Xiaohongshu couture via `small-artist-brain`'s 5-gate check.
+- Wire `essence-divergence-brain` into `01_router/creative-skill-router` (`SKILL.md`, `references/router-quickstart.md`, `references/skill-map.md`) and `src/lib/routerEngine.ts` while keeping it strictly `on-demand` (not bloating `always_on`).
+- Add regression test suite `tests/test_essence_divergence_brain.py`.
+
+## [7.4.0] — 2026-12-17 · Xiaohongshu female-oriented aesthetic axioms & 5-gate self-critique loop
+
+- Upgrade `02_design/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md` and `02_design/small-artist-brain/SKILL.md` with **5 Core Xiaohongshu Female-Oriented Aesthetic Axioms** (appeal-first commission desire, unified couture set cohesion, >=75% clean unpatterned fabric + at most 1 surreal gimmick, 5.5–6.8 head playful poise, and 80–85% neutral base + single focal chroma) plus a mandatory **5-Gate Self-Critique Aesthetic Gate** before prompt compilation.
+- Codify empirical image-test guardrails from real runs (`USER-IMAGE-REPORT` `FB-20261217-03` & `FB-20261217-04` in `feedback-ledger.md`): confirm the `[User-tested]` subtraction hand-drawn hard-edged watercolor syntax (`8.5–9/10` pomegranate film-reel OC & `REF-011` validation) while blacklisting the default maid/pleated-skirt shell, blazer + Oxford shoes + hard plastic `faceted glass-prism overskirt`, and Western antique porcelain/clockwork/gouache poison tokens.
+- Sync `00_core/personal-identity-profile/references/taste-core.md` (keeping L1 well within budget), `02_design/small-artist-brain/references/composition-quick-card.md`, `02_design/character-design-engine/references/foundational-character-design-methodology.md`, `03_prompt/moss-image-renderer/references/otaku-aesthetic-playbook.md`, and regression checks in `tests/test_moss_otaku_aesthetic_upgrade.py`.
+
 ## [7.3.0] — 2026-12-17 · Foundational 6-step character design methodology & local reference library scaffold
 
 - Add `02_design/character-design-engine/references/foundational-character-design-methodology.md` and link it in `02_design/character-design-engine/SKILL.md`: formalizes the 6-step foundational character design engine (concept bone-extraction & gap hooks, 4 non-default silhouette gravity archetypes + negative-space cuts, Big-Medium-Small rhythm, 5-part coordinated designer-set & 60/30/10 material triad, 3-tier value grouping + <=3% vitality accent, and visual-flow / hand-drawn medium checks).

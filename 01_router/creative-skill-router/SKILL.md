@@ -78,6 +78,10 @@ identity → Aesthetic Gate → **small-artist-brain**（独立审美 Decision S
 
 软件 UI/UX、前端、管理面板、工具网站、移动端布局及 ChatGPT 风格界面 → 按需加载 `chatgpt-inspired-ui`；根据任务、现有技术栈和行为做结构、组件、交互与响应式验证。**软件 UI 不走插画、图像 Prompt 或生图 Renderer 管线**；如另有插画任务再独立路由。
 
+### 1.5 本质发散与追本溯源设计（按需）
+
+触发「**本质发散 / 追本溯源 / 聪明的抄 / 发散设计 / 去皮留核**」或要求参考某张图但彻底做出看不出源头的全新原创时，按需加载 **`essence-divergence-brain`**（排除法定位决定性因素 → 形式升维至纯感受本质 → 丢弃原外壳 → 四阶跨场景/载体重构），再交由 `aesthetic-director-core` 与对应设计 specialist（女性向 OC 必经 `small-artist-brain` 5 关自评门）落地 Blueprint。它不直接输出模型语法，也不取代已有设计 owner。
+
 ### 2. 已完成设计 → 模型提示词
 
 完整设计 / blueprint / 明确锁定事实：

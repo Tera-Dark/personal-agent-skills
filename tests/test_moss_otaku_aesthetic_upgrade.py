@@ -98,8 +98,32 @@ class MossOtakuAestheticUpgradeTests(unittest.TestCase):
         ledger = (ROOT / "00_core/personal-identity-profile/references/feedback-ledger.md").read_text(
             encoding="utf-8"
         )
-        for fid in ("FB-20261217-01", "FB-20261217-02"):
+        for fid in ("FB-20261217-01", "FB-20261217-02", "FB-20261217-03", "FB-20261217-04"):
             self.assertIn(fid, ledger)
+
+    def test_v74_xiaohongshu_female_aesthetic_five_gate_self_critique(self):
+        grammar = (
+            ROOT / "02_design/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md"
+        ).read_text(encoding="utf-8")
+        for token in (
+            "5 条底层公理",
+            "减法雕塑高定",
+            "5 关自我评价门",
+            "Gate 1",
+            "Gate 5",
+            "faceted glass-prism overskirt",
+            "porcelain / doll-like / clockwork / gears / crackle / gouache",
+        ):
+            self.assertIn(token, grammar)
+
+        small_skill = (ROOT / "02_design/small-artist-brain/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("5 关自我评价门", small_skill)
+
+        playbook = (
+            ROOT / "bundle/references/moss-image-renderer/references/otaku-aesthetic-playbook.md"
+        ).read_text(encoding="utf-8")
+        self.assertIn("faceted glass-prism overskirt", playbook)
+        self.assertNotIn("dark-navy corset bodice flares into an asymmetrical pleated skirt", playbook)
 
 
 if __name__ == "__main__":

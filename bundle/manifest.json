@@ -1,16 +1,16 @@
 {
   "name": "personal-agent-skills",
-  "version": "7.3.0",
+  "version": "7.5.0",
   "repo": "Tera-Dark/personal-agent-skills",
   "branch": "main",
   "raw_base": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/",
   "harness_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/HARNESS.md",
   "harness_full_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/HARNESS-FULL.md",
   "aistudio_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/AISTUDIO.md",
-  "aistudio_tokens": 6404,
-  "handshake": "Harness v7.3.0 loaded · 21 modules · 说需求，或发参考图。",
-  "core_tokens": 5313,
-  "full_tokens": 264987,
+  "aistudio_tokens": 6552,
+  "handshake": "Harness v7.5.0 loaded · 22 modules · 说需求，或发参考图。",
+  "core_tokens": 5460,
+  "full_tokens": 273906,
   "pipeline": {
     "aesthetic_gate": "aesthetic-director-core",
     "blueprint_gate": {
@@ -185,7 +185,7 @@
           "path": "references/taste-core.md",
           "bundle_path": "bundle/references/personal-identity-profile/references/taste-core.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/personal-identity-profile/references/taste-core.md",
-          "tokens": 1359
+          "tokens": 1396
         },
         {
           "path": "references/design-dislikes.md",
@@ -245,7 +245,7 @@
           "path": "references/feedback-ledger.md",
           "bundle_path": "bundle/references/personal-identity-profile/references/feedback-ledger.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/personal-identity-profile/references/feedback-ledger.md",
-          "tokens": 2188
+          "tokens": 2580
         },
         {
           "path": "references/identity-quickstart.md",
@@ -256,7 +256,7 @@
       ],
       "tokens_skill": 709,
       "tokens_bundle": 1548,
-      "tokens_full_bundle": 33349
+      "tokens_full_bundle": 33778
     },
     {
       "name": "aesthetic-director-core",
@@ -434,7 +434,7 @@
           "path": "references/router-quickstart.md",
           "bundle_path": "bundle/references/creative-skill-router/references/router-quickstart.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/creative-skill-router/references/router-quickstart.md",
-          "tokens": 602
+          "tokens": 689
         },
         {
           "path": "references/task-classification.md",
@@ -464,12 +464,12 @@
           "path": "references/skill-map.md",
           "bundle_path": "bundle/references/creative-skill-router/references/skill-map.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/creative-skill-router/references/skill-map.md",
-          "tokens": 504
+          "tokens": 555
         }
       ],
-      "tokens_skill": 2634,
-      "tokens_bundle": 3162,
-      "tokens_full_bundle": 7603
+      "tokens_skill": 2819,
+      "tokens_bundle": 3347,
+      "tokens_full_bundle": 7926
     },
     {
       "name": "character-design-engine",
@@ -508,7 +508,7 @@
           "path": "references/foundational-character-design-methodology.md",
           "bundle_path": "bundle/references/character-design-engine/references/foundational-character-design-methodology.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/character-design-engine/references/foundational-character-design-methodology.md",
-          "tokens": 1871
+          "tokens": 1962
         },
         {
           "path": "references/oc-design-system.md",
@@ -537,7 +537,7 @@
       ],
       "tokens_skill": 2618,
       "tokens_bundle": 3269,
-      "tokens_full_bundle": 19192
+      "tokens_full_bundle": 19282
     },
     {
       "name": "chatgpt-inspired-ui",
@@ -611,6 +611,39 @@
       "tokens_skill": 2596,
       "tokens_bundle": 3025,
       "tokens_full_bundle": 7073
+    },
+    {
+      "name": "essence-divergence-brain",
+      "layer": "02_design",
+      "load": "on-demand",
+      "status": "active",
+      "version": "1.0.0",
+      "description": "Root-tracing creative divergence engine (Two-Step Invisible Imitation — Deconstruct via 4-Axis Exclusion Test to Pure Sensation Essence, then Recombine Across Brand-New Scenes, Props, Garments & Framing). Use when the user asks for 本质发散, 追本溯源, 聪明的抄, 发散设计, essence divergence, or borrowing a reference's underlying magic without copying its surface shell. Does not own final aesthetic gatekeeping, blueprint locking, Danbooru tag verification, or model syntax.",
+      "triggers": "本质发散, 追本溯源, 聪明的抄, 抽离重构, 发散设计, 去皮留核, 万应, essence divergence, invisible imitation, deconstruct and recombine",
+      "path": "02_design/essence-divergence-brain",
+      "source_url": "https://github.com/Tera-Dark/personal-agent-skills/tree/main/02_design/essence-divergence-brain",
+      "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/modules/essence-divergence-brain.md",
+      "references": [
+        "references/oc-and-illustration-transfer.md",
+        "references/invisible-imitation-methodology.md"
+      ],
+      "reference_files": [
+        {
+          "path": "references/oc-and-illustration-transfer.md",
+          "bundle_path": "bundle/references/essence-divergence-brain/references/oc-and-illustration-transfer.md",
+          "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/essence-divergence-brain/references/oc-and-illustration-transfer.md",
+          "tokens": 1460
+        },
+        {
+          "path": "references/invisible-imitation-methodology.md",
+          "bundle_path": "bundle/references/essence-divergence-brain/references/invisible-imitation-methodology.md",
+          "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/essence-divergence-brain/references/invisible-imitation-methodology.md",
+          "tokens": 1849
+        }
+      ],
+      "tokens_skill": 2223,
+      "tokens_bundle": 2588,
+      "tokens_full_bundle": 5763
     },
     {
       "name": "illustration-direction",
@@ -796,18 +829,18 @@
           "path": "references/xiaohongshu-oc-couture-grammar.md",
           "bundle_path": "bundle/references/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md",
-          "tokens": 1516
+          "tokens": 3218
         },
         {
           "path": "references/composition-quick-card.md",
           "bundle_path": "bundle/references/small-artist-brain/references/composition-quick-card.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/small-artist-brain/references/composition-quick-card.md",
-          "tokens": 764
+          "tokens": 785
         }
       ],
-      "tokens_skill": 4286,
-      "tokens_bundle": 4875,
-      "tokens_full_bundle": 21519
+      "tokens_skill": 4503,
+      "tokens_bundle": 5092,
+      "tokens_full_bundle": 23460
     },
     {
       "name": "anima-renderer",
@@ -957,7 +990,7 @@
           "path": "references/otaku-aesthetic-playbook.md",
           "bundle_path": "bundle/references/moss-image-renderer/references/otaku-aesthetic-playbook.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/moss-image-renderer/references/otaku-aesthetic-playbook.md",
-          "tokens": 2514
+          "tokens": 2854
         },
         {
           "path": "references/official-spec-and-sources.md",
@@ -974,7 +1007,7 @@
       ],
       "tokens_skill": 4144,
       "tokens_bundle": 4726,
-      "tokens_full_bundle": 18728
+      "tokens_full_bundle": 19068
     },
     {
       "name": "nai5-renderer",

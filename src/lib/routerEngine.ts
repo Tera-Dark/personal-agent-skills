@@ -106,6 +106,10 @@ export function analyzePromptIntent(
     aestheticModules.push('small-artist-brain');
     reasons.push('挂载 small-artist-brain 审美决策覆盖层');
   }
+  if (/本质发散|追本溯源|聪明的抄|抽离重构|发散设计|去皮留核|essence\s*divergence|invisible\s*imitation/.test(lower)) {
+    aestheticModules.push('essence-divergence-brain');
+    reasons.push('挂载 essence-divergence-brain 追本溯源本质发散模块');
+  }
   if (/电影感|日系电影|抓拍|纪实|生活流|观察机位|镜头|雨夜|街头|cinematic|美学摄影|光影摄影/.test(lower)) {
     aestheticModules.push('japanese-cinematic-composition');
     reasons.push('挂载 japanese-cinematic-composition 机位与决定性瞬间模块');
