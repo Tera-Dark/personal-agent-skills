@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.2.0] — 2026-12-17 · Graphic narrative gate, anatomy safety & style-soul extraction
+
+- Add **Graphic Narrative & Negative-Space Gate** (default ≥30%–40% clean breathing negative space, explicit positive/negative polarity before detail, core psychological shape contrast, and ban on unrequested background clutter such as temples, ponds, light beams, or confetti trails) across `unified-otaku-aesthetic-atlas.md`, `aesthetic-director-core/SKILL.md`, `illustration-direction/SKILL.md`, and `moss-image-renderer/SKILL.md`.
+- Add **Anti-Safe-Boring Concept & 5-Slot Variation Pools** in `unified-otaku-aesthetic-atlas.md` (independent engineering translation inspired by `sammyteng/illustration-studio`, `nraford7/art-direct`, and `master-aesthetic-de-ai-engine` concepts) to replace predictable white-backdrop prop-holding poses with ownable sculptural/graphic carriers and edge dissolution.
+- Add **Single-Vantage Anatomy Safety** across `illustration-direction/SKILL.md`, `visual-prompt-core/SKILL.md`, `moss-image-renderer/SKILL.md`, L2 task cards, and `otaku-aesthetic-playbook.md` (with concrete failure-vs-fix case notes; `IMAGE-PENDING` where model behavior varies).
+- Add **6-Dimension Style-Soul Extraction** to `04_analysis/image-reverse-analysis/SKILL.md` and `references/design-language-extraction.md` (inspired by `uyoujian/style-prompt-extractor` methodology) to extract polarity, spatial logic, breathing ratio, psychological contrast, brushwork dissolution, and cultural bone structure instead of prop lists.
+- Sync `taste-core.md` (staying under L1 5500-token budget), L2 task cards (`portrait.md`, `concept-poster.md`), `server.ts`, and regression tests.
+
 ## [7.1.0] — 2026-12-16 · MOSS unified otaku aesthetic & web-Gemini vitality upgrade
 
 - Add `00_core/aesthetic-director-core/references/unified-otaku-aesthetic-atlas.md` integrating the owner's five preferred aesthetic domains (female-oriented commission illustration, commercial anime-game key visuals, Japanese subculture/moe, Onmyoji-style eastern fantasy, and poetic aesthetic photography) with positive vitality drivers (living gaze spark, anime shape flow, translucent air & color chemistry, macro silhouette with breathing negative space).

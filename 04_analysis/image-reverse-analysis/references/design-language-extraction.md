@@ -42,6 +42,11 @@ melancholic moon fantasy
 becomes:
 moonlight, soft expression, flowing fabric, quiet atmosphere
 
-## 5. Reconstruction
+## 5. Reconstruction & Style-Soul Preservation
 
 Create an original design inspired by principles, not a direct copy of the image.
+
+When extracting aesthetic soul from a reference illustration, strip away specific character props first and preserve:
+- **Positive/negative polarity & breathing void** (e.g., black-over-white split, expansive ivory void >=30%–40%; never replace clean negative space with unrequested buildings, ponds, or particles).
+- **Psychological shape contrast** (e.g., fragile curled posture vs. massive sweeping outer silhouette).
+- **Brushwork & edge dissolution** (e.g., chalky dry-brush fading into paper, ink-wash edges, selective foreground blur).

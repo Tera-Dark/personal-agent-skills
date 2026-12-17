@@ -1,16 +1,16 @@
 {
   "name": "personal-agent-skills",
-  "version": "7.1.0",
+  "version": "7.2.0",
   "repo": "Tera-Dark/personal-agent-skills",
   "branch": "main",
   "raw_base": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/",
   "harness_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/HARNESS.md",
   "harness_full_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/HARNESS-FULL.md",
   "aistudio_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/AISTUDIO.md",
-  "aistudio_tokens": 6283,
-  "handshake": "Harness v7.1.0 loaded · 21 modules · 说需求，或发参考图。",
-  "core_tokens": 5192,
-  "full_tokens": 257967,
+  "aistudio_tokens": 6404,
+  "handshake": "Harness v7.2.0 loaded · 21 modules · 说需求，或发参考图。",
+  "core_tokens": 5313,
+  "full_tokens": 260657,
   "pipeline": {
     "aesthetic_gate": "aesthetic-director-core",
     "blueprint_gate": {
@@ -83,7 +83,7 @@
           "character-design-engine",
           "illustration-direction"
         ],
-        "tokens": 671,
+        "tokens": 789,
         "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/task-packs/portrait.md"
       },
       "cinematic-duo": {
@@ -103,7 +103,7 @@
           "illustration-direction",
           "small-artist-brain"
         ],
-        "tokens": 672,
+        "tokens": 794,
         "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/task-packs/concept-poster.md"
       },
       "fast-variant": {
@@ -185,7 +185,7 @@
           "path": "references/taste-core.md",
           "bundle_path": "bundle/references/personal-identity-profile/references/taste-core.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/personal-identity-profile/references/taste-core.md",
-          "tokens": 1238
+          "tokens": 1359
         },
         {
           "path": "references/design-dislikes.md",
@@ -256,7 +256,7 @@
       ],
       "tokens_skill": 709,
       "tokens_bundle": 1548,
-      "tokens_full_bundle": 32928
+      "tokens_full_bundle": 33049
     },
     {
       "name": "aesthetic-director-core",
@@ -324,7 +324,7 @@
           "path": "references/unified-otaku-aesthetic-atlas.md",
           "bundle_path": "bundle/references/aesthetic-director-core/references/unified-otaku-aesthetic-atlas.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/aesthetic-director-core/references/unified-otaku-aesthetic-atlas.md",
-          "tokens": 1839
+          "tokens": 2902
         },
         {
           "path": "references/taste-calibration-pairs.md",
@@ -399,9 +399,9 @@
           "tokens": 1231
         }
       ],
-      "tokens_skill": 4898,
-      "tokens_bundle": 6090,
-      "tokens_full_bundle": 51952
+      "tokens_skill": 4907,
+      "tokens_bundle": 6100,
+      "tokens_full_bundle": 53026
     },
     {
       "name": "creative-skill-router",
@@ -690,9 +690,9 @@
           "tokens": 2549
         }
       ],
-      "tokens_skill": 4965,
-      "tokens_bundle": 5785,
-      "tokens_full_bundle": 28650
+      "tokens_skill": 4988,
+      "tokens_bundle": 5808,
+      "tokens_full_bundle": 28672
     },
     {
       "name": "japanese-cinematic-composition",
@@ -943,7 +943,7 @@
           "path": "references/otaku-aesthetic-playbook.md",
           "bundle_path": "bundle/references/moss-image-renderer/references/otaku-aesthetic-playbook.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/moss-image-renderer/references/otaku-aesthetic-playbook.md",
-          "tokens": 2031
+          "tokens": 2514
         },
         {
           "path": "references/official-spec-and-sources.md",
@@ -958,9 +958,9 @@
           "tokens": 2471
         }
       ],
-      "tokens_skill": 3927,
-      "tokens_bundle": 4509,
-      "tokens_full_bundle": 18028
+      "tokens_skill": 4144,
+      "tokens_bundle": 4726,
+      "tokens_full_bundle": 18728
     },
     {
       "name": "nai5-renderer",
@@ -1078,9 +1078,9 @@
       "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/modules/visual-prompt-core.md",
       "references": [],
       "reference_files": [],
-      "tokens_skill": 2433,
-      "tokens_bundle": 2581,
-      "tokens_full_bundle": 2581
+      "tokens_skill": 2577,
+      "tokens_bundle": 2725,
+      "tokens_full_bundle": 2725
     },
     {
       "name": "image-reverse-analysis",
@@ -1108,12 +1108,12 @@
           "path": "references/design-language-extraction.md",
           "bundle_path": "bundle/references/image-reverse-analysis/references/design-language-extraction.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/image-reverse-analysis/references/design-language-extraction.md",
-          "tokens": 228
+          "tokens": 370
         }
       ],
-      "tokens_skill": 1422,
-      "tokens_bundle": 1779,
-      "tokens_full_bundle": 4540
+      "tokens_skill": 1907,
+      "tokens_bundle": 2264,
+      "tokens_full_bundle": 5168
     },
     {
       "name": "prompt-analysis",

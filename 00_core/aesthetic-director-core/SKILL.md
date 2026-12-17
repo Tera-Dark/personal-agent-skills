@@ -176,7 +176,7 @@ Brief 用中文或英文均可，跟随用户当前语言。不加解释段落�
 
 - 女性向肖像：加载 references/small-artist-portrait-brain.md / references/small-artist-style-atlas.md，优先脸、发型、衣饰形体与活人动作，不强求故事舞台。
 - 绘画式游戏大插画：加载 references/ruoganzhao-composition-color-grammar.md 或 references/cookingsiya-painterly-story-grammar.md；光线连接人物/环境，先做可见动势和信息取舍。
-- **五大宅向统合审美（女画师约稿 / 二游立绘 / 日系亚萌亚文化 / 阴阳师东方妖异 / 美学摄影）**：当发现方案干瘪像“客观说明书”或缺少二次元灵性时，读取 `references/unified-otaku-aesthetic-atlas.md`，按题材单选 1 主（或 1 主 + 1 辅）审美域，用活人眼神火花、反重力绘画动势与通透光色空气代替堆砌禁令后的平庸安全牌。
+- **五大宅向统合审美与图形叙事**：方案干瘪缺灵性时读 `references/unified-otaku-aesthetic-atlas.md`（女画师约稿/二游立绘/日系亚萌/阴阳师东方妖异/美学摄影），以眼神火花、反重力动势与通透光色破平庸。纯艺术插画保留 ≥30% 呼吸留白与心理图形对抗，禁无因果建筑/水池/光柱堆料，并用装置化载体、材质消融与五槽变量轮换避免安全套路。
 
 **普通 NAI5 不重复预设 artist stack 与质量层**：用户已外部固定，模型提示词只保留内容版；明确点名才包含画师/质量。
 

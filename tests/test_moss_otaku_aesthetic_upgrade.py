@@ -61,6 +61,27 @@ class MossOtakuAestheticUpgradeTests(unittest.TestCase):
         self.assertNotIn("? 3500 : 5500", server_text)
         self.assertIn("28000", server_text)
 
+    def test_v72_graphic_narrative_anatomy_safety_and_style_soul(self):
+        atlas = (ROOT / "00_core/aesthetic-director-core/references/unified-otaku-aesthetic-atlas.md").read_text(
+            encoding="utf-8"
+        )
+        for token in ("≥30%–40%", "图形叙事与留白铁律", "反安全平庸", "五槽美学变量轮换表"):
+            self.assertIn(token, atlas)
+
+        director_doc = (ROOT / "02_design/illustration-direction/SKILL.md").read_text(encoding="utf-8")
+        prompt_core = (ROOT / "03_prompt/visual-prompt-core/SKILL.md").read_text(encoding="utf-8")
+        moss_pack = (ROOT / "bundle/pipelines/moss.md").read_text(encoding="utf-8")
+        for doc in (director_doc, prompt_core, moss_pack):
+            self.assertIn("单一机位解剖", doc)
+
+        self.assertIn("图形叙事与留白铁律", moss_pack)
+
+        analysis_skill = (ROOT / "04_analysis/image-reverse-analysis/SKILL.md").read_text(encoding="utf-8")
+        analysis_bundle = (ROOT / "bundle/modules/image-reverse-analysis.md").read_text(encoding="utf-8")
+        for doc in (analysis_skill, analysis_bundle):
+            self.assertIn("去主体留灵魂 · 进阶 6 维", doc)
+            self.assertIn("正负形与色块极性", doc)
+
 
 if __name__ == "__main__":
     unittest.main()

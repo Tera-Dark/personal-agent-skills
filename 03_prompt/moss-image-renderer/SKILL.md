@@ -58,6 +58,8 @@ MOSS 官方确认三种输入**格式**、Tag 字段顺序和示例；未发布�
 MOSS 默认不带 NAI5 外部画师串，若 Caption 只写冷冰冰的剪裁清单与 `muted / overcast / no staged pose`，模型会跌回平庸平均值。在不违背上游 Design Lock 且不冒充官方魔法词的前提下，所有宅向/摄影向 Caption 均须显式锚定**媒介质感 + 线条与笔触 + 光色空气化学反应 + 眼神与发衣流动韵律**（以下全部属于 `[Candidate]` 视觉策略，仍标 `IMAGE-PENDING` 直到用户实测）：
 
 - **反干瘪笔录化**：禁止博物馆藏品说明/裁缝报告式死板句（如 `carefully curved waist seam, minimal background distractions`）；改用**活人眼神火花、透光发缘、冷暖空气渗色、反重力轻盈发丝与衣摆弧线**组织流畅英文自然语言，同时保持“主体→构图与瞬间→核心服设剪裁与材质→环境光色”顺序。
+- **图形叙事与留白铁律**：纯艺术插画优先干净二元正负形留白（≥30% 呼吸空间），禁止为显得华丽擅自塞入古建筑屋檐、水池、天光光柱或碎金箔传送带等 AI 堆料；原创插画优先使用强雕塑感图形载体或材质消融，避免“白底抱花站姿”安全平庸牌。
+- **单一机位解剖安全红线**：MOSS 英文 Caption 必须在单一自然视角下物理成立（优先清晰平视/微仰三分之二站/坐/跪姿），严禁同时要求互斥的正背面细节或极端后仰俯拍多动作；有效视觉正文保持精炼聚焦（典型艺术插画约 160–230 词，防冗长失焦）。
 - **五大宅向方向渲染锚定速查**（单选 1 主或 1 主 + 1 辅）：
   - **女画师约稿**：`delicate colored anime linework, airy painterly cel-shading, translucent light-catching hair strands, soft color bleeding in shadows, crisp expressive eyes and ornate collar/hands framed by breathing negative space.`
   - **二游高完成度立绘**：`polished high-craft anime game key visual, crisp readable macro silhouette, sweeping hair and garment motion curve, distinct specular sheen across silk, matte fabric and metal clasps, sculpted directional lighting with clean volume shadows.`
