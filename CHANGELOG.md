@@ -1,5 +1,11 @@
 # Changelog
 
+## [7.3.0] — 2026-12-17 · Foundational 6-step character design methodology & local reference library scaffold
+
+- Add `02_design/character-design-engine/references/foundational-character-design-methodology.md` and link it in `02_design/character-design-engine/SKILL.md`: formalizes the 6-step foundational character design engine (concept bone-extraction & gap hooks, 4 non-default silhouette gravity archetypes + negative-space cuts, Big-Medium-Small rhythm, 5-part coordinated designer-set & 60/30/10 material triad, 3-tier value grouping + <=3% vitality accent, and visual-flow / hand-drawn medium checks).
+- Add git-ignored local private reference library scaffold via `.gitignore` (`local_refs/`) and stdlib CLI `scripts/ref_library.py` (`init`, `rebuild-index`, `list`, `stats`) supporting 8-dimension design DNA cards under `local_refs/character-design-library/`.
+- Add `tests/test_character_design_methodology_and_ref_lib.py` covering methodology bundling, `.gitignore` privacy boundary, and `ref_library.py` indexing/filtering.
+
 ## [7.2.1] — 2026-12-17 · Scope Xiaohongshu female-oriented OC couture to small-artist-brain
 
 - Add `02_design/small-artist-brain/references/xiaohongshu-oc-couture-grammar.md` and link it in `02_design/small-artist-brain/SKILL.md` and `references/composition-quick-card.md`, strictly scoping Xiaohongshu/Miyoushe-style female-oriented OC maximalist couture & hand-drawn watercolor design plates under `small-artist-brain` (explicitly excluded from everyday design, candid daily, or realistic cinema modes).

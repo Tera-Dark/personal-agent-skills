@@ -27,3 +27,6 @@ coverage/
 .env*
 !.env.example
 .aistudio/
+
+# Local private visual reference library (never commit copyrighted images)
+local_refs/

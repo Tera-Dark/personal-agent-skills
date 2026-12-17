@@ -1,6 +1,6 @@
 {
   "name": "personal-agent-skills",
-  "version": "7.2.1",
+  "version": "7.3.0",
   "repo": "Tera-Dark/personal-agent-skills",
   "branch": "main",
   "raw_base": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/",
@@ -8,9 +8,9 @@
   "harness_full_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/HARNESS-FULL.md",
   "aistudio_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/AISTUDIO.md",
   "aistudio_tokens": 6404,
-  "handshake": "Harness v7.2.1 loaded · 21 modules · 说需求，或发参考图。",
+  "handshake": "Harness v7.3.0 loaded · 21 modules · 说需求，或发参考图。",
   "core_tokens": 5313,
-  "full_tokens": 262921,
+  "full_tokens": 264987,
   "pipeline": {
     "aesthetic_gate": "aesthetic-director-core",
     "blueprint_gate": {
@@ -485,6 +485,7 @@
       "references": [
         "references/maximalist-oc-design-grammar.md",
         "references/maximalist-atelier-plate-grammar.md",
+        "references/foundational-character-design-methodology.md",
         "references/oc-design-system.md",
         "references/commercial-game-fashion-calibration-2026-10.md",
         "references/otaku-garment-lexicon.md",
@@ -502,6 +503,12 @@
           "bundle_path": "bundle/references/character-design-engine/references/maximalist-atelier-plate-grammar.md",
           "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/character-design-engine/references/maximalist-atelier-plate-grammar.md",
           "tokens": 1623
+        },
+        {
+          "path": "references/foundational-character-design-methodology.md",
+          "bundle_path": "bundle/references/character-design-engine/references/foundational-character-design-methodology.md",
+          "bundle_url": "https://raw.githubusercontent.com/Tera-Dark/personal-agent-skills/main/bundle/references/character-design-engine/references/foundational-character-design-methodology.md",
+          "tokens": 1871
         },
         {
           "path": "references/oc-design-system.md",
@@ -528,9 +535,9 @@
           "tokens": 1916
         }
       ],
-      "tokens_skill": 2449,
-      "tokens_bundle": 3039,
-      "tokens_full_bundle": 17128
+      "tokens_skill": 2618,
+      "tokens_bundle": 3269,
+      "tokens_full_bundle": 19192
     },
     {
       "name": "chatgpt-inspired-ui",

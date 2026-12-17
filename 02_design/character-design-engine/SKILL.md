@@ -25,6 +25,8 @@ metadata:
 
 本 Skill 不写 Anima / NAI5 语法。本 Skill 不重新决定品味——品味来自 `personal-identity-profile`。
 
+进行原创服设与深度角色底层构建时，按需加载 `references/foundational-character-design-methodology.md`（抽骨不抽皮、跨维反差、4 类重心原型、BMS 体量节奏、5 部位闭环与 3 级明度分组，并支持按需检索本地参考库基因卡）。
+
 ## 为什么不是一张表
 
 上一版的输出契约是 `Identity: / Background: / Silhouette: / Costume: / ...` 十三个空格。空格会被填满，而且每格填的都是最常见值。
@@ -100,6 +102,7 @@ A character blueprint is READY when identity and locked facts, relevant silhouet
 ## References
 
 - `references/oc-design-system.md` — 六层结构、五种轮廓策略、姿势-镜头对应、展示方式、复杂度控制、反平庸检查、开放式请求默认行为
+- `references/foundational-character-design-methodology.md` — **底层角色设计 6 步高阶方法论**：抽骨不抽皮、跨维反差钩子、4 类重心原型、BMS 体量节奏、5 部位同源闭环、3 级明度分组与本地参考库联动协议
 - `references/garment-lexicon.md` — 穿搭原型、四层叠穿、不对称手法、材质碰撞矩阵、领/袖/腰/裙词汇（英文短语可直接进 prompt）
 - `references/otaku-garment-lexicon.md` — 二次元宅向服设词库：女画师约稿轻高定、二游礼装、日系亚萌/亚文化、阴阳师和风妖异、美学摄影轻时装与萌点剪裁法则
 - `references/commercial-game-fashion-calibration-2026-10.md` — 二游商业高定、妩媚擦边边界、新中式旗袍联动与防重复模板校准
